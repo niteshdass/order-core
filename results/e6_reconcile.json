@@ -1,0 +1,459 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memGB": 8,
+    "postgres": "PostgreSQL 16.15",
+    "poolSize": 50,
+    "runs": 10,
+    "scale": 1,
+    "startedAt": "2026-12-01T10:14:36.495Z"
+  },
+  "res": {
+    "drop0.05": [
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1212,
+        "dropped": 66,
+        "before": {
+          "mismatched": 32,
+          "ordersNotPaid": 23
+        },
+        "repaired": 32,
+        "reconcileMs": 38.38563600000634,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1230,
+        "dropped": 52,
+        "before": {
+          "mismatched": 21,
+          "ordersNotPaid": 18
+        },
+        "repaired": 21,
+        "reconcileMs": 25.172618000011425,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1186,
+        "dropped": 46,
+        "before": {
+          "mismatched": 25,
+          "ordersNotPaid": 21
+        },
+        "repaired": 25,
+        "reconcileMs": 31.04563500000222,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1178,
+        "dropped": 52,
+        "before": {
+          "mismatched": 23,
+          "ordersNotPaid": 21
+        },
+        "repaired": 23,
+        "reconcileMs": 34.51611799999955,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1190,
+        "dropped": 58,
+        "before": {
+          "mismatched": 28,
+          "ordersNotPaid": 26
+        },
+        "repaired": 28,
+        "reconcileMs": 43.0384400000039,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1232,
+        "dropped": 66,
+        "before": {
+          "mismatched": 33,
+          "ordersNotPaid": 24
+        },
+        "repaired": 33,
+        "reconcileMs": 53.29549499999848,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1176,
+        "dropped": 55,
+        "before": {
+          "mismatched": 34,
+          "ordersNotPaid": 28
+        },
+        "repaired": 34,
+        "reconcileMs": 33.03743300001952,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1206,
+        "dropped": 74,
+        "before": {
+          "mismatched": 41,
+          "ordersNotPaid": 34
+        },
+        "repaired": 41,
+        "reconcileMs": 54.72943999999552,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1178,
+        "dropped": 56,
+        "before": {
+          "mismatched": 25,
+          "ordersNotPaid": 22
+        },
+        "repaired": 25,
+        "reconcileMs": 41.5475199999928,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.05,
+        "events": 1196,
+        "dropped": 49,
+        "before": {
+          "mismatched": 24,
+          "ordersNotPaid": 22
+        },
+        "repaired": 24,
+        "reconcileMs": 48.46056500001578,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      }
+    ],
+    "drop0.2": [
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1212,
+        "dropped": 248,
+        "before": {
+          "mismatched": 121,
+          "ordersNotPaid": 98
+        },
+        "repaired": 121,
+        "reconcileMs": 178.31529699999373,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1230,
+        "dropped": 237,
+        "before": {
+          "mismatched": 124,
+          "ordersNotPaid": 102
+        },
+        "repaired": 124,
+        "reconcileMs": 173.55703300001915,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1186,
+        "dropped": 222,
+        "before": {
+          "mismatched": 115,
+          "ordersNotPaid": 97
+        },
+        "repaired": 115,
+        "reconcileMs": 253.0969000000041,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1178,
+        "dropped": 224,
+        "before": {
+          "mismatched": 114,
+          "ordersNotPaid": 99
+        },
+        "repaired": 114,
+        "reconcileMs": 130.41247300000396,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1190,
+        "dropped": 231,
+        "before": {
+          "mismatched": 103,
+          "ordersNotPaid": 86
+        },
+        "repaired": 103,
+        "reconcileMs": 117.56594800000312,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1232,
+        "dropped": 250,
+        "before": {
+          "mismatched": 121,
+          "ordersNotPaid": 97
+        },
+        "repaired": 121,
+        "reconcileMs": 207.07122800001525,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1176,
+        "dropped": 253,
+        "before": {
+          "mismatched": 129,
+          "ordersNotPaid": 111
+        },
+        "repaired": 129,
+        "reconcileMs": 137.05157599999802,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1206,
+        "dropped": 266,
+        "before": {
+          "mismatched": 140,
+          "ordersNotPaid": 110
+        },
+        "repaired": 140,
+        "reconcileMs": 166.1450269999914,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1178,
+        "dropped": 204,
+        "before": {
+          "mismatched": 92,
+          "ordersNotPaid": 79
+        },
+        "repaired": 92,
+        "reconcileMs": 151.91361399999005,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      },
+      {
+        "n": 500,
+        "dropProb": 0.2,
+        "events": 1196,
+        "dropped": 212,
+        "before": {
+          "mismatched": 118,
+          "ordersNotPaid": 98
+        },
+        "repaired": 118,
+        "reconcileMs": 127.38598600000842,
+        "after": {
+          "mismatched": 0,
+          "ordersNotPaid": 0
+        },
+        "afterLateRedelivery": {
+          "duplicateCaptures": 0,
+          "ledgerSum": 0,
+          "duplicateEmails": 0,
+          "ordersNotPaid": 0
+        }
+      }
+    ]
+  }
+}

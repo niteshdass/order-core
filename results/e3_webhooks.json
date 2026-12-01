@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memGB": 8,
+    "postgres": "PostgreSQL 16.15",
+    "poolSize": 50,
+    "runs": 10,
+    "scale": 1,
+    "startedAt": "2026-12-01T10:14:36.495Z"
+  },
+  "res": {
+    "naive": [
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 708,
+        "deliveries": 1800,
+        "wrongFinalStatus": 161,
+        "duplicateCaptures": 440,
+        "revenueErrorCents": 440000,
+        "duplicateEmails": 440
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 712,
+        "deliveries": 1764,
+        "wrongFinalStatus": 165,
+        "duplicateCaptures": 442,
+        "revenueErrorCents": 442000,
+        "duplicateEmails": 442
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 734,
+        "deliveries": 1834,
+        "wrongFinalStatus": 165,
+        "duplicateCaptures": 470,
+        "revenueErrorCents": 470000,
+        "duplicateEmails": 470
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 734,
+        "deliveries": 1811,
+        "wrongFinalStatus": 167,
+        "duplicateCaptures": 454,
+        "revenueErrorCents": 454000,
+        "duplicateEmails": 454
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 708,
+        "deliveries": 1812,
+        "wrongFinalStatus": 166,
+        "duplicateCaptures": 463,
+        "revenueErrorCents": 463000,
+        "duplicateEmails": 463
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 740,
+        "deliveries": 1873,
+        "wrongFinalStatus": 177,
+        "duplicateCaptures": 453,
+        "revenueErrorCents": 453000,
+        "duplicateEmails": 453
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 704,
+        "deliveries": 1737,
+        "wrongFinalStatus": 154,
+        "duplicateCaptures": 430,
+        "revenueErrorCents": 430000,
+        "duplicateEmails": 430
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 718,
+        "deliveries": 1862,
+        "wrongFinalStatus": 157,
+        "duplicateCaptures": 486,
+        "revenueErrorCents": 486000,
+        "duplicateEmails": 486
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 698,
+        "deliveries": 1724,
+        "wrongFinalStatus": 152,
+        "duplicateCaptures": 428,
+        "revenueErrorCents": 428000,
+        "duplicateEmails": 428
+      },
+      {
+        "variant": "naive",
+        "orders": 300,
+        "events": 742,
+        "deliveries": 1874,
+        "wrongFinalStatus": 168,
+        "duplicateCaptures": 458,
+        "revenueErrorCents": 458000,
+        "duplicateEmails": 458
+      }
+    ],
+    "guarded": [
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 708,
+        "deliveries": 1800,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 712,
+        "deliveries": 1764,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 734,
+        "deliveries": 1834,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 734,
+        "deliveries": 1811,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 708,
+        "deliveries": 1812,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 740,
+        "deliveries": 1873,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 704,
+        "deliveries": 1737,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 718,
+        "deliveries": 1862,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 698,
+        "deliveries": 1724,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      },
+      {
+        "variant": "guarded",
+        "orders": 300,
+        "events": 742,
+        "deliveries": 1874,
+        "wrongFinalStatus": 0,
+        "duplicateCaptures": 0,
+        "revenueErrorCents": 0,
+        "ledgerSum": 0,
+        "duplicateEmails": 0,
+        "stockSold": 300,
+        "stockStillReserved": 0
+      }
+    ]
+  }
+}

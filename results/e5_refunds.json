@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memGB": 8,
+    "postgres": "PostgreSQL 16.15",
+    "poolSize": 50,
+    "runs": 10,
+    "scale": 1,
+    "startedAt": "2026-12-01T10:14:36.495Z"
+  },
+  "res": {
+    "naive": [
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 198,
+        "overRefundCents": 963000,
+        "accepted": 987
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 200,
+        "overRefundCents": 982000,
+        "accepted": 994
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 198,
+        "overRefundCents": 975000,
+        "accepted": 991
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 197,
+        "overRefundCents": 961000,
+        "accepted": 986
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 199,
+        "overRefundCents": 977000,
+        "accepted": 992
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 198,
+        "overRefundCents": 951000,
+        "accepted": 983
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 199,
+        "overRefundCents": 968000,
+        "accepted": 989
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 198,
+        "overRefundCents": 942000,
+        "accepted": 980
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 197,
+        "overRefundCents": 973000,
+        "accepted": 990
+      },
+      {
+        "variant": "naive",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 197,
+        "overRefundCents": 964000,
+        "accepted": 987
+      }
+    ],
+    "guarded": [
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      },
+      {
+        "variant": "guarded",
+        "orders": 200,
+        "attemptsPerOrder": 5,
+        "amount": 3000,
+        "maxAllowedPerOrder": 3,
+        "overRefundedOrders": 0,
+        "overRefundCents": 0,
+        "accepted": 600
+      }
+    ]
+  }
+}

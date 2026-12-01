@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memGB": 8,
+    "postgres": "PostgreSQL 16.15",
+    "poolSize": 50,
+    "runs": 10,
+    "scale": 1,
+    "startedAt": "2026-12-01T10:14:36.495Z"
+  },
+  "res": {
+    "dual-write": [
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 114,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 101,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 105,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 93,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 80,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 95,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 87,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 93,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 95,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "dual-write",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "lostEvents": 88,
+        "brokerDuplicates": 0,
+        "duplicateEffects": 0
+      }
+    ],
+    "outbox": [
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 14,
+        "relayRounds": 114,
+        "lostEvents": 0,
+        "brokerDuplicates": 87,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 15,
+        "relayRounds": 115,
+        "lostEvents": 0,
+        "brokerDuplicates": 72,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 8,
+        "relayRounds": 108,
+        "lostEvents": 0,
+        "brokerDuplicates": 50,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 13,
+        "relayRounds": 113,
+        "lostEvents": 0,
+        "brokerDuplicates": 66,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 13,
+        "relayRounds": 113,
+        "lostEvents": 0,
+        "brokerDuplicates": 59,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 11,
+        "relayRounds": 111,
+        "lostEvents": 0,
+        "brokerDuplicates": 59,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 6,
+        "relayRounds": 106,
+        "lostEvents": 0,
+        "brokerDuplicates": 22,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 15,
+        "relayRounds": 115,
+        "lostEvents": 0,
+        "brokerDuplicates": 97,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 17,
+        "relayRounds": 117,
+        "lostEvents": 0,
+        "brokerDuplicates": 85,
+        "effects": 1000,
+        "duplicateEffects": 0
+      },
+      {
+        "variant": "outbox",
+        "n": 1000,
+        "crashProb": 0.1,
+        "paid": 1000,
+        "crashes": 4,
+        "relayRounds": 104,
+        "lostEvents": 0,
+        "brokerDuplicates": 26,
+        "effects": 1000,
+        "duplicateEffects": 0
+      }
+    ]
+  }
+}

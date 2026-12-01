@@ -1,0 +1,24 @@
+{
+  "name": "order-core",
+  "version": "1.0.0",
+  "description": "Reference implementation and fault-injection experiments: correctness patterns for order systems",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "tsx tests/functional.ts",
+    "experiments": "tsx experiments/run-all.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}

@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memGB": 8,
+    "postgres": "PostgreSQL 16.15",
+    "poolSize": 50,
+    "runs": 10,
+    "scale": 1,
+    "startedAt": "2026-12-01T10:14:36.495Z"
+  },
+  "res": {
+    "naive": [
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      },
+      {
+        "variant": "naive",
+        "logical": 200,
+        "copies": 3,
+        "orders": 600,
+        "duplicateOrders": 400,
+        "unitsTaken": 600
+      }
+    ],
+    "idempotent": [
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      },
+      {
+        "variant": "idempotent",
+        "logical": 200,
+        "copies": 3,
+        "orders": 200,
+        "duplicateOrders": 0,
+        "unitsTaken": 200
+      }
+    ]
+  }
+}
